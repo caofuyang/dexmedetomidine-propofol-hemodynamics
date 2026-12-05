@@ -1,21 +1,29 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the article and this repository."
-title: "Analysis code and aggregate results: outcome-definition dependence of the dexmedetomidine versus propofol haemodynamic comparison (eICU-CRD and MIMIC-IV)"
-version: 2.0.0
-date-released: "2026-10-15"
+title: "Analysis code and aggregate results: how the definition of hypotension changes the apparent haemodynamic safety of dexmedetomidine versus propofol (eICU-CRD and MIMIC-IV)"
+version: 2.2.0
+date-released: "2026-12-05"
 license: MIT
 type: software
 authors:
-  - family-names: Cao
-    given-names: Fuyang
-  - family-names: Li
-    given-names: Juan
   - family-names: Li
     given-names: Jiannan
+    orcid: "https://orcid.org/0009-0004-0267-7848"
+  - family-names: Zeng
+    given-names: Ruxiao
+    orcid: "https://orcid.org/0009-0002-9120-3999"
+  - family-names: Chen
+    given-names: Yanhong
+    orcid: "https://orcid.org/0009-0002-9195-8494"
+  - family-names: Cao
+    given-names: Fuyang
+    orcid: "https://orcid.org/0000-0002-3746-8489"
   - family-names: Liu
     given-names: Xiaomei
-  - family-names: Yang
-    given-names: Lu
+    orcid: "https://orcid.org/0009-0000-4707-8348"
+  - family-names: Li
+    given-names: Juan
+    orcid: "https://orcid.org/0009-0001-1161-5452"
 repository-code: "https://github.com/caofuyang/dexmedetomidine-propofol-hemodynamics"
 keywords:
   - critical care
